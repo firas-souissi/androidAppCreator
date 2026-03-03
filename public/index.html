@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Select Phone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="top-bar-title">Android App Creator</div>
+      <div class="top-bar-actions">
+        <button type="button" class="icon-button" onclick="window.location.href='/'" title="Home">
+          ⌂
+        </button>
+      </div>
+    </div>
+    <div class="app-container">
+      <h1>Choose Your Phone</h1>
+      <form id="phone-form">
+        <div class="form-row">
+          <label for="manufacturer">Manufacturer</label>
+          <select id="manufacturer" name="manufacturer" required>
+            <option value="">Select manufacturer</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="model">Model</label>
+          <select id="model" name="model" required>
+            <option value="">Select model</option>
+          </select>
+        </div>
+        <button type="submit" class="primary-btn">Continue</button>
+      </form>
+    </div>
+    <script src="select.js"></script>
+  </body>
+  </html>
+

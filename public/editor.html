@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Phone Screen Editor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="top-bar-title">Android App Creator</div>
+      <div class="top-bar-actions">
+        <button type="button" id="home-btn" class="icon-button" title="Home">
+          ⌂
+        </button>
+        <button type="button" id="undo-btn" class="icon-button" title="Undo last shape">
+          ↶
+        </button>
+        <button type="button" id="save-btn" class="icon-button" title="Save phone image">
+          💾
+        </button>
+      </div>
+    </div>
+    <div class="app-container editor-layout">
+      <div class="palette">
+        <h2>Shapes</h2>
+        <div class="shape shape-rect" draggable="true" data-shape="rect">
+          Rectangle
+        </div>
+        <div class="shape shape-circle" draggable="true" data-shape="circle">
+          Circle
+        </div>
+        <div class="shape shape-pill" draggable="true" data-shape="pill">
+          Pill
+        </div>
+      </div>
+
+      <div class="phone-area">
+        <div class="phone" id="phone-shell">
+          <div class="phone-notch"></div>
+          <div id="phone-screen" class="phone-screen"></div>
+        </div>
+      </div>
+
+      <div class="side-panel">
+        <h2 id="phone-label">Phone editor</h2>
+        <ul>
+          <li>Drag a shape from the left onto the phone screen.</li>
+          <li>Click a placed shape to select it.</li>
+          <li>Use your mouse to drag shapes around the screen.</li>
+        </ul>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="editor.js"></script>
+  </body>
+  </html>
+
